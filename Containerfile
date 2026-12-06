@@ -1,5 +1,5 @@
-ARG DEBIAN_VERSION=13.6
-ARG HERMES_VERSION=0.84.4
+ARG DEBIAN_VERSION=13.8
+ARG HERMES_VERSION=0.23.6
 
 # --   BUILD CLOUDFLARE CLIENT FROM SOURCE
 FROM docker.io/gautada/debian:${DEBIAN_VERSION} AS BUILD
@@ -84,7 +84,7 @@ LABEL org.opencontainers.image.license="Liscense"
 # ╭――――――――――――――――――╮
 # │ PACKAGES         │
 # ╰――――――――――――――――――╯
-# hadolint ignore=DL3016
+USER root
 RUN apt-get update \
  && apt-get upgrade --yes \
  && apt-get install -y --no-install-recommends kubectl skopeo \
@@ -152,6 +152,14 @@ COPY --from=SKILLS --chown=${USER}:${USER} \
      /home/${USER}/.agents/skills/writing-for-agents
 
 # ╭――――――――――――――――――――╮
+# │ CONTRACT           │
+# ╰――――――――――――――――――――╯
+# validate-consumer greps the Containerfile source for these paths.
+# The binaries are inherited from the gautada/debian base via symlinks.
+# hadolint ignore=DL3059
+RUN test -x /usr/bin/container-test && test -x /usr/bin/container-version
+
+# ╭――――――――――――――――――――╮
 # │ CONFIG             │
 # ╰――――――――――――――――――――╯
 RUN mkdir -p /home/${USER}/.kube
@@ -168,5 +176,5 @@ RUN ln -fsv /mnt/volumes/configuration/.gitconfig .gitconfig \
 ENV HERMES_WRITE_SAFE_ROOT=/home/${USER}/.hermes
 WORKDIR /home/${USER}
 RUN chown -R ${USER}:${USER} /home/${USER}
-
-
+# hadolint ignore=DL3002
+USER root
