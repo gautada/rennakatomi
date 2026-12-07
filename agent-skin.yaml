@@ -1,0 +1,81 @@
+# Hermes skin — Ren Nakatomi infrastructure theme
+name: blue-infra
+description: Cool blues — Ren Nakatomi, infrastructure architect
+
+colors:
+  background: "#0a1628"
+
+  ui_accent: "#5b9bf5"
+  banner_accent: "#5b9bf5"
+
+  ui_tool: "#3dc9f0"
+  ui_thinking: "#6a7fa8"
+
+  banner_title: "#a0d2ff"
+  banner_text: "#d0dff0"
+  ui_text: "#d0dff0"
+  ui_primary: "#a0d2ff"
+  ui_label: "#8baac8"
+  banner_dim: "#4a6a8a"
+  banner_border: "#1e3554"
+  ui_border: "#1e3554"
+
+  ui_ok: "#4ae0a0"
+  ui_warn: "#f0c050"
+  ui_error: "#f06070"
+
+  prompt: "#5b9bf5"
+  input_rule: "#3d7ad0"
+  response_border: "#3dc9f0"
+  status_bar_bg: "#061020"
+  status_bar_text: "#d0dff0"
+  status_bar_good: "#4ae0a0"
+  status_bar_warn: "#f0c050"
+  status_bar_critical: "#f06070"
+  session_label: "#a0d2ff"
+  session_border: "#1e3554"
+
+  diff_added: "#4ae0a0"
+  diff_removed: "#f06070"
+  diff_added_word: "#60f0b0"
+  diff_removed_word: "#ff8090"
+
+  syntax_string: "#7ec8e3"
+  syntax_number: "#a0d2ff"
+  syntax_keyword: "#5b9bf5"
+  syntax_comment: "#4a6a8a"
+
+  completion_menu_bg: "#0e1e38"
+  completion_menu_current_bg: "#1e3554"
+
+spinner:
+  waiting_faces: ["(鍵)", "(網)", "(⚙)", "(▶)", "(⟳)"]
+  thinking_faces: ["(鍵)", "(網)", "(⚙)", "(◈)", "(⟳)"]
+  thinking_verbs:
+    - "scanning nodes"
+    - "tracing routes"
+    - "inspecting pods"
+    - "reading manifests"
+    - "checking health"
+    - "auditing config"
+    - "mapping topology"
+    - "resolving state"
+  wings:
+    - ["◇", "◇"]
+    - ["⟨", "⟩"]
+    - ["╸", "╺"]
+    - ["⬡", "⬡"]
+
+branding:
+  agent_name: "Ren Nakatomi"
+  welcome: "Ren Nakatomi online. Infrastructure architect for gautier.org."
+  goodbye: "Ren out. ◇"
+  response_label: " ◇ Ren "
+  prompt_symbol: "❯"
+  help_header: "(◇) Available Commands"
+
+tool_prefix: "┊"
+
+banner_logo: "[bold #3d7ad0]██████╗ ███████╗███╗   ██╗      ███╗   ██╗ █████╗ ██╗  ██╗ █████╗ ████████╗ ██████╗ ███╗   ███╗██╗[/]\n[bold #4a8ae0]██╔══██╗██╔════╝████╗  ██║      ████╗  ██║██╔══██╗██║ ██╔╝██╔══██╗╚══██╔══╝██╔═══██╗████╗ ████║██║[/]\n[#5b9bf5]██████╔╝█████╗  ██╔██╗ ██║█████╗██╔██╗ ██║███████║█████╔╝ ███████║   ██║   ██║   ██║██╔████╔██║██║[/]\n[#7eb8f6]██╔══██╗██╔══╝  ██║╚██╗██║╚════╝██║╚██╗██║██╔══██║██╔═██╗ ██╔══██║   ██║   ██║   ██║██║╚██╔╝██║██║[/]\n[#a0d2ff]██║  ██║███████╗██║ ╚████║      ██║ ╚████║██║  ██║██║  ██╗██║  ██║   ██║   ╚██████╔╝██║ ╚═╝ ██║██║[/]\n[#c0e4ff]╚═╝  ╚═╝╚══════╝╚═╝  ╚═══╝      ╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝    ╚═════╝ ╚═╝     ╚═╝╚═╝[/]"
+
+banner_hero: "[#1e3554]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⣀⣀⣀⣀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]\n[#2a4a6e]⠀⠀⠀⠀⠀⠀⢀⣠⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣄⡀⠀⠀⠀⠀⠀⠀[/]\n[#3d7ad0]⠀⠀⠀⠀⢀⣴⣿⡿⠛⠉⠀⠀⠀⠀⠀⠀⠉⠛⢿⣿⣦⡀⠀⠀⠀⠀[/]\n[#4a8ae0]⠀⠀⠀⣠⣿⡿⠋⠀⠀⠀⠀⣠⣤⣄⠀⠀⠀⠀⠙⢿⣿⣄⠀⠀⠀[/]\n[#5b9bf5]⠀⠀⢰⣿⡟⠀⠀⠀⠀⢠⣾⣿⣿⣷⡄⠀⠀⠀⠀⠻⣿⡆⠀⠀[/]\n[#5b9bf5]⠀⠀⣾⣿⠁⠀⠀⠀⠀⣿⣿⣏⣹⣿⣿⠀⠀⠀⠀⠀⣿⣷⠀⠀[/]\n[#3dc9f0]⠀⠀⣿⣿⠀⠀⠀⠀⠀⠹⣿⣿⣿⣿⠏⠀⠀⠀⠀⠀⣿⣿⠀⠀[/]\n[#3dc9f0]⠀⠀⣿⣿⠀⠀⠀◇⠀⠀⠈⠛⠛⠁⠀⠀◇⠀⠀⣿⣿⠀⠀[/]\n[#5b9bf5]⠀⠀⢿⣿⡄⠀⠀⠀⠀⣀⣤⣤⣤⣀⠀⠀⠀⠀⢠⣿⡿⠀⠀[/]\n[#4a8ae0]⠀⠀⠘⣿⣷⡀⠀⣠⣾⡿⠋⠉⠙⢿⣷⣄⠀⢀⣾⣿⠃⠀⠀[/]\n[#3d7ad0]⠀⠀⠀⠹⣿⣿⣾⣿⠟⠀⠀⠀⠀⠀⠻⣿⣷⣿⣿⠏⠀⠀⠀[/]\n[#2a4a6e]⠀⠀⠀⠀⠈⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠟⠁⠀⠀⠀⠀[/]\n[#1e3554]⠀⠀⠀⠀⠀⠀⠀⠉⠛⠿⠿⠿⠿⠿⠿⠛⠉⠀⠀⠀⠀⠀⠀⠀[/]\n[dim #4a6a8a]⠀⠀⠀⠀⠀⠀infrastructure architect⠀⠀⠀⠀⠀⠀[/]"
