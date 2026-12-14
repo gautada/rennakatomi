@@ -170,6 +170,7 @@ RUN rm /etc/services.d/dashboard/down
 # ╭――――――――――――――――――――╮
 # │ CONFIG             │
 # ╰――――――――――――――――――――╯
+# hadolint ignore=DL3059
 RUN mkdir -p /home/${USER}/.kube
 WORKDIR /home/${USER}/.kube
 RUN ln -fsv /mnt/volumes/data/kube.config ./config \
