@@ -160,8 +160,17 @@ COPY --from=SKILLS --chown=${USER}:${USER} \
 RUN test -x /usr/bin/container-test && test -x /usr/bin/container-version
 
 # ╭――――――――――――――――――――╮
+# │ SERVICES           │
+# ╰――――――――――――――――――――╯
+# The hermes base image ships both s6 services (gateway, dashboard) in a down
+# state. Remove the down file for the services this agent needs at boot.
+# hadolint ignore=DL3059
+RUN rm /etc/services.d/dashboard/down
+
+# ╭――――――――――――――――――――╮
 # │ CONFIG             │
 # ╰――――――――――――――――――――╯
+# hadolint ignore=DL3059
 RUN mkdir -p /home/${USER}/.kube
 WORKDIR /home/${USER}/.kube
 RUN ln -fsv /mnt/volumes/data/kube.config ./config \
